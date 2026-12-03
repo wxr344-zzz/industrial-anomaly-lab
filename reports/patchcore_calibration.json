@@ -1,0 +1,192 @@
+{
+  "metadata": {
+    "model": "patchcore",
+    "backbone": "resnet18",
+    "input_size": 224,
+    "seed": 42,
+    "fit_count": 167,
+    "calibration_count": 42,
+    "threshold": 1.4674681425094604,
+    "heat_scale": 1.5367687940597534,
+    "threshold_policy": "95th percentile (higher) of 42 held-out normal train scores; not a guaranteed deployment FPR",
+    "fit_seconds": 6.289554000002681,
+    "device": "cuda",
+    "torch_version": "2.6.0+cu124",
+    "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "fit_peak_gpu_mb": 530.474496,
+    "coreset_ratio": 0.01,
+    "anomalib": "2.2.0",
+    "pretrained": "ImageNet resnet18-f37072fd from download.pytorch.org",
+    "split_sha256": "89c07ec96bb3625f74ae3ad9f1abda7a1724d9bec63c2908c446adcf2c2d064a"
+  },
+  "scores": [
+    {
+      "path": "data/bottle/train/good/002.png",
+      "score": 1.294865369796753
+    },
+    {
+      "path": "data/bottle/train/good/003.png",
+      "score": 1.2171106338500977
+    },
+    {
+      "path": "data/bottle/train/good/005.png",
+      "score": 1.2160884141921997
+    },
+    {
+      "path": "data/bottle/train/good/013.png",
+      "score": 1.2384648323059082
+    },
+    {
+      "path": "data/bottle/train/good/015.png",
+      "score": 1.263871431350708
+    },
+    {
+      "path": "data/bottle/train/good/021.png",
+      "score": 1.2491340637207031
+    },
+    {
+      "path": "data/bottle/train/good/030.png",
+      "score": 1.2929192781448364
+    },
+    {
+      "path": "data/bottle/train/good/036.png",
+      "score": 1.4365967512130737
+    },
+    {
+      "path": "data/bottle/train/good/037.png",
+      "score": 1.3072162866592407
+    },
+    {
+      "path": "data/bottle/train/good/042.png",
+      "score": 1.4674681425094604
+    },
+    {
+      "path": "data/bottle/train/good/044.png",
+      "score": 1.280946969985962
+    },
+    {
+      "path": "data/bottle/train/good/045.png",
+      "score": 1.3078633546829224
+    },
+    {
+      "path": "data/bottle/train/good/047.png",
+      "score": 1.2876743078231812
+    },
+    {
+      "path": "data/bottle/train/good/060.png",
+      "score": 1.2650187015533447
+    },
+    {
+      "path": "data/bottle/train/good/061.png",
+      "score": 1.2907928228378296
+    },
+    {
+      "path": "data/bottle/train/good/064.png",
+      "score": 1.2107573747634888
+    },
+    {
+      "path": "data/bottle/train/good/069.png",
+      "score": 1.2494556903839111
+    },
+    {
+      "path": "data/bottle/train/good/073.png",
+      "score": 1.5545871257781982
+    },
+    {
+      "path": "data/bottle/train/good/080.png",
+      "score": 1.2572565078735352
+    },
+    {
+      "path": "data/bottle/train/good/085.png",
+      "score": 1.2304710149765015
+    },
+    {
+      "path": "data/bottle/train/good/089.png",
+      "score": 1.4033528566360474
+    },
+    {
+      "path": "data/bottle/train/good/100.png",
+      "score": 1.244429111480713
+    },
+    {
+      "path": "data/bottle/train/good/104.png",
+      "score": 1.2103946208953857
+    },
+    {
+      "path": "data/bottle/train/good/111.png",
+      "score": 1.3487310409545898
+    },
+    {
+      "path": "data/bottle/train/good/123.png",
+      "score": 1.2975586652755737
+    },
+    {
+      "path": "data/bottle/train/good/124.png",
+      "score": 1.2656646966934204
+    },
+    {
+      "path": "data/bottle/train/good/140.png",
+      "score": 1.4665884971618652
+    },
+    {
+      "path": "data/bottle/train/good/152.png",
+      "score": 1.3672356605529785
+    },
+    {
+      "path": "data/bottle/train/good/160.png",
+      "score": 1.4956780672073364
+    },
+    {
+      "path": "data/bottle/train/good/165.png",
+      "score": 1.2444103956222534
+    },
+    {
+      "path": "data/bottle/train/good/167.png",
+      "score": 1.2047029733657837
+    },
+    {
+      "path": "data/bottle/train/good/168.png",
+      "score": 1.1928868293762207
+    },
+    {
+      "path": "data/bottle/train/good/169.png",
+      "score": 1.2542365789413452
+    },
+    {
+      "path": "data/bottle/train/good/176.png",
+      "score": 1.2210655212402344
+    },
+    {
+      "path": "data/bottle/train/good/177.png",
+      "score": 1.2394453287124634
+    },
+    {
+      "path": "data/bottle/train/good/182.png",
+      "score": 1.2837308645248413
+    },
+    {
+      "path": "data/bottle/train/good/187.png",
+      "score": 1.2039380073547363
+    },
+    {
+      "path": "data/bottle/train/good/194.png",
+      "score": 1.3997201919555664
+    },
+    {
+      "path": "data/bottle/train/good/195.png",
+      "score": 1.216999888420105
+    },
+    {
+      "path": "data/bottle/train/good/201.png",
+      "score": 1.3783904314041138
+    },
+    {
+      "path": "data/bottle/train/good/204.png",
+      "score": 1.2136409282684326
+    },
+    {
+      "path": "data/bottle/train/good/208.png",
+      "score": 1.1879664659500122
+    }
+  ]
+}

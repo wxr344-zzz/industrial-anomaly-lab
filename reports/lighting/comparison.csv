@@ -1,0 +1,13 @@
+﻿group,model,brightness,before_fp,after_fp,before_fn,after_fn,before_pollution_fn,after_pollution_fn,new_misses
+calibration,patchcore,0.8,6,3,0,0,0,0,0
+calibration,patchcore,1.0,2,2,0,0,0,0,0
+calibration,patchcore,1.2,1,1,0,0,0,0,0
+holdout_refit,patchcore,0.8,5,3,0,0,0,0,0
+holdout_refit,patchcore,1.0,3,3,0,0,0,0,0
+holdout_refit,patchcore,1.2,3,3,0,0,0,0,0
+official,padim,0.8,1,1,2,2,2,2,0
+official,padim,1.0,1,1,2,2,2,2,0
+official,padim,1.2,1,1,2,2,2,2,0
+official,patchcore,0.8,2,0,0,0,0,0,0
+official,patchcore,1.0,0,0,0,0,0,0,0
+official,patchcore,1.2,1,1,0,0,0,0,0

@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "bottle/ground_truth/broken_large": 20,
+    "bottle/ground_truth/broken_small": 22,
+    "bottle/ground_truth/contamination": 21,
+    "bottle/test/broken_large": 20,
+    "bottle/test/broken_small": 22,
+    "bottle/test/contamination": 21,
+    "bottle/test/good": 20,
+    "bottle/train/good": 209
+  },
+  "byte_identical_image_duplicates": [],
+  "all_images_decodable": true,
+  "all_manifest_hashes_valid": true,
+  "mirror_revision": "c75b39616f84db43677bcc8228caaafaf5096d7f"
+}

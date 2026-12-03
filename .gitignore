@@ -1,0 +1,17 @@
+.venv/
+cache/
+data/
+models/
+__pycache__/
+*.pyc
+reports/predictions/
+reports/server*.log
+reports/server.pid
+/portfolio-source.zip
+/IndustrialAnomalyLab.html
+/industrial-anomaly-lab-source.zip
+reports/*.log
+reports/environment.json
+reports/benchmarks/*/
+!reports/benchmarks/bottle/
+!reports/benchmarks/metal_nut/

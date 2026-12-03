@@ -1,0 +1,1735 @@
+{
+  "split": {
+    "seed": 42,
+    "fit": [
+      "data/metal_nut/train/good/000.png",
+      "data/metal_nut/train/good/001.png",
+      "data/metal_nut/train/good/006.png",
+      "data/metal_nut/train/good/007.png",
+      "data/metal_nut/train/good/008.png",
+      "data/metal_nut/train/good/009.png",
+      "data/metal_nut/train/good/010.png",
+      "data/metal_nut/train/good/011.png",
+      "data/metal_nut/train/good/012.png",
+      "data/metal_nut/train/good/014.png",
+      "data/metal_nut/train/good/017.png",
+      "data/metal_nut/train/good/018.png",
+      "data/metal_nut/train/good/019.png",
+      "data/metal_nut/train/good/020.png",
+      "data/metal_nut/train/good/022.png",
+      "data/metal_nut/train/good/023.png",
+      "data/metal_nut/train/good/024.png",
+      "data/metal_nut/train/good/025.png",
+      "data/metal_nut/train/good/026.png",
+      "data/metal_nut/train/good/027.png",
+      "data/metal_nut/train/good/028.png",
+      "data/metal_nut/train/good/031.png",
+      "data/metal_nut/train/good/032.png",
+      "data/metal_nut/train/good/033.png",
+      "data/metal_nut/train/good/034.png",
+      "data/metal_nut/train/good/035.png",
+      "data/metal_nut/train/good/037.png",
+      "data/metal_nut/train/good/038.png",
+      "data/metal_nut/train/good/039.png",
+      "data/metal_nut/train/good/040.png",
+      "data/metal_nut/train/good/041.png",
+      "data/metal_nut/train/good/043.png",
+      "data/metal_nut/train/good/046.png",
+      "data/metal_nut/train/good/048.png",
+      "data/metal_nut/train/good/049.png",
+      "data/metal_nut/train/good/050.png",
+      "data/metal_nut/train/good/051.png",
+      "data/metal_nut/train/good/053.png",
+      "data/metal_nut/train/good/054.png",
+      "data/metal_nut/train/good/055.png",
+      "data/metal_nut/train/good/056.png",
+      "data/metal_nut/train/good/057.png",
+      "data/metal_nut/train/good/058.png",
+      "data/metal_nut/train/good/059.png",
+      "data/metal_nut/train/good/061.png",
+      "data/metal_nut/train/good/062.png",
+      "data/metal_nut/train/good/063.png",
+      "data/metal_nut/train/good/064.png",
+      "data/metal_nut/train/good/065.png",
+      "data/metal_nut/train/good/066.png",
+      "data/metal_nut/train/good/067.png",
+      "data/metal_nut/train/good/068.png",
+      "data/metal_nut/train/good/069.png",
+      "data/metal_nut/train/good/070.png",
+      "data/metal_nut/train/good/071.png",
+      "data/metal_nut/train/good/072.png",
+      "data/metal_nut/train/good/073.png",
+      "data/metal_nut/train/good/074.png",
+      "data/metal_nut/train/good/075.png",
+      "data/metal_nut/train/good/076.png",
+      "data/metal_nut/train/good/077.png",
+      "data/metal_nut/train/good/080.png",
+      "data/metal_nut/train/good/081.png",
+      "data/metal_nut/train/good/082.png",
+      "data/metal_nut/train/good/083.png",
+      "data/metal_nut/train/good/084.png",
+      "data/metal_nut/train/good/086.png",
+      "data/metal_nut/train/good/087.png",
+      "data/metal_nut/train/good/088.png",
+      "data/metal_nut/train/good/089.png",
+      "data/metal_nut/train/good/090.png",
+      "data/metal_nut/train/good/091.png",
+      "data/metal_nut/train/good/092.png",
+      "data/metal_nut/train/good/093.png",
+      "data/metal_nut/train/good/094.png",
+      "data/metal_nut/train/good/095.png",
+      "data/metal_nut/train/good/096.png",
+      "data/metal_nut/train/good/097.png",
+      "data/metal_nut/train/good/098.png",
+      "data/metal_nut/train/good/099.png",
+      "data/metal_nut/train/good/100.png",
+      "data/metal_nut/train/good/102.png",
+      "data/metal_nut/train/good/103.png",
+      "data/metal_nut/train/good/105.png",
+      "data/metal_nut/train/good/107.png",
+      "data/metal_nut/train/good/108.png",
+      "data/metal_nut/train/good/110.png",
+      "data/metal_nut/train/good/112.png",
+      "data/metal_nut/train/good/113.png",
+      "data/metal_nut/train/good/114.png",
+      "data/metal_nut/train/good/116.png",
+      "data/metal_nut/train/good/117.png",
+      "data/metal_nut/train/good/118.png",
+      "data/metal_nut/train/good/119.png",
+      "data/metal_nut/train/good/120.png",
+      "data/metal_nut/train/good/121.png",
+      "data/metal_nut/train/good/122.png",
+      "data/metal_nut/train/good/123.png",
+      "data/metal_nut/train/good/124.png",
+      "data/metal_nut/train/good/125.png",
+      "data/metal_nut/train/good/126.png",
+      "data/metal_nut/train/good/127.png",
+      "data/metal_nut/train/good/128.png",
+      "data/metal_nut/train/good/129.png",
+      "data/metal_nut/train/good/130.png",
+      "data/metal_nut/train/good/131.png",
+      "data/metal_nut/train/good/136.png",
+      "data/metal_nut/train/good/137.png",
+      "data/metal_nut/train/good/138.png",
+      "data/metal_nut/train/good/139.png",
+      "data/metal_nut/train/good/140.png",
+      "data/metal_nut/train/good/141.png",
+      "data/metal_nut/train/good/142.png",
+      "data/metal_nut/train/good/143.png",
+      "data/metal_nut/train/good/144.png",
+      "data/metal_nut/train/good/145.png",
+      "data/metal_nut/train/good/146.png",
+      "data/metal_nut/train/good/147.png",
+      "data/metal_nut/train/good/148.png",
+      "data/metal_nut/train/good/150.png",
+      "data/metal_nut/train/good/151.png",
+      "data/metal_nut/train/good/152.png",
+      "data/metal_nut/train/good/153.png",
+      "data/metal_nut/train/good/154.png",
+      "data/metal_nut/train/good/155.png",
+      "data/metal_nut/train/good/156.png",
+      "data/metal_nut/train/good/157.png",
+      "data/metal_nut/train/good/158.png",
+      "data/metal_nut/train/good/161.png",
+      "data/metal_nut/train/good/162.png",
+      "data/metal_nut/train/good/163.png",
+      "data/metal_nut/train/good/164.png",
+      "data/metal_nut/train/good/165.png",
+      "data/metal_nut/train/good/166.png",
+      "data/metal_nut/train/good/167.png",
+      "data/metal_nut/train/good/168.png",
+      "data/metal_nut/train/good/169.png",
+      "data/metal_nut/train/good/170.png",
+      "data/metal_nut/train/good/171.png",
+      "data/metal_nut/train/good/173.png",
+      "data/metal_nut/train/good/174.png",
+      "data/metal_nut/train/good/176.png",
+      "data/metal_nut/train/good/177.png",
+      "data/metal_nut/train/good/178.png",
+      "data/metal_nut/train/good/179.png",
+      "data/metal_nut/train/good/181.png",
+      "data/metal_nut/train/good/183.png",
+      "data/metal_nut/train/good/184.png",
+      "data/metal_nut/train/good/185.png",
+      "data/metal_nut/train/good/186.png",
+      "data/metal_nut/train/good/188.png",
+      "data/metal_nut/train/good/189.png",
+      "data/metal_nut/train/good/190.png",
+      "data/metal_nut/train/good/191.png",
+      "data/metal_nut/train/good/193.png",
+      "data/metal_nut/train/good/194.png",
+      "data/metal_nut/train/good/196.png",
+      "data/metal_nut/train/good/197.png",
+      "data/metal_nut/train/good/198.png",
+      "data/metal_nut/train/good/199.png",
+      "data/metal_nut/train/good/200.png",
+      "data/metal_nut/train/good/201.png",
+      "data/metal_nut/train/good/203.png",
+      "data/metal_nut/train/good/204.png",
+      "data/metal_nut/train/good/205.png",
+      "data/metal_nut/train/good/206.png",
+      "data/metal_nut/train/good/207.png",
+      "data/metal_nut/train/good/208.png",
+      "data/metal_nut/train/good/209.png",
+      "data/metal_nut/train/good/210.png",
+      "data/metal_nut/train/good/211.png",
+      "data/metal_nut/train/good/214.png",
+      "data/metal_nut/train/good/215.png",
+      "data/metal_nut/train/good/216.png",
+      "data/metal_nut/train/good/217.png",
+      "data/metal_nut/train/good/218.png"
+    ],
+    "calibration": [
+      "data/metal_nut/train/good/002.png",
+      "data/metal_nut/train/good/003.png",
+      "data/metal_nut/train/good/004.png",
+      "data/metal_nut/train/good/005.png",
+      "data/metal_nut/train/good/013.png",
+      "data/metal_nut/train/good/015.png",
+      "data/metal_nut/train/good/016.png",
+      "data/metal_nut/train/good/021.png",
+      "data/metal_nut/train/good/029.png",
+      "data/metal_nut/train/good/030.png",
+      "data/metal_nut/train/good/036.png",
+      "data/metal_nut/train/good/042.png",
+      "data/metal_nut/train/good/044.png",
+      "data/metal_nut/train/good/045.png",
+      "data/metal_nut/train/good/047.png",
+      "data/metal_nut/train/good/052.png",
+      "data/metal_nut/train/good/060.png",
+      "data/metal_nut/train/good/078.png",
+      "data/metal_nut/train/good/079.png",
+      "data/metal_nut/train/good/085.png",
+      "data/metal_nut/train/good/101.png",
+      "data/metal_nut/train/good/104.png",
+      "data/metal_nut/train/good/106.png",
+      "data/metal_nut/train/good/109.png",
+      "data/metal_nut/train/good/111.png",
+      "data/metal_nut/train/good/115.png",
+      "data/metal_nut/train/good/132.png",
+      "data/metal_nut/train/good/133.png",
+      "data/metal_nut/train/good/134.png",
+      "data/metal_nut/train/good/135.png",
+      "data/metal_nut/train/good/149.png",
+      "data/metal_nut/train/good/159.png",
+      "data/metal_nut/train/good/160.png",
+      "data/metal_nut/train/good/172.png",
+      "data/metal_nut/train/good/175.png",
+      "data/metal_nut/train/good/180.png",
+      "data/metal_nut/train/good/182.png",
+      "data/metal_nut/train/good/187.png",
+      "data/metal_nut/train/good/192.png",
+      "data/metal_nut/train/good/195.png",
+      "data/metal_nut/train/good/202.png",
+      "data/metal_nut/train/good/212.png",
+      "data/metal_nut/train/good/213.png",
+      "data/metal_nut/train/good/219.png"
+    ]
+  },
+  "results": [
+    {
+      "summary": {
+        "model": "patchcore",
+        "category": "metal_nut",
+        "threshold": 2.081376552581787,
+        "fit": 176,
+        "calibration": 44,
+        "normal": 22,
+        "defects": 93,
+        "fp": 4,
+        "fn": 3,
+        "auroc": 0.9872922776148583
+      },
+      "calibration_scores": [
+        1.9648993015289307,
+        1.9103879928588867,
+        1.9324513673782349,
+        1.8779029846191406,
+        1.9124667644500732,
+        1.8703806400299072,
+        1.8726669549942017,
+        2.0816221237182617,
+        1.9685108661651611,
+        1.9970663785934448,
+        1.991126537322998,
+        1.9239225387573242,
+        1.968001365661621,
+        1.8440711498260498,
+        1.8372876644134521,
+        1.9980225563049316,
+        1.9245661497116089,
+        1.9892183542251587,
+        2.081376552581787,
+        1.9374310970306396,
+        1.853147268295288,
+        1.8837323188781738,
+        1.9353740215301514,
+        1.8420836925506592,
+        1.9730274677276611,
+        1.9470853805541992,
+        1.9671961069107056,
+        1.9654874801635742,
+        1.8995893001556396,
+        1.9369287490844727,
+        2.0186524391174316,
+        1.9659755229949951,
+        1.8700624704360962,
+        1.9479045867919922,
+        1.9628345966339111,
+        1.872848391532898,
+        2.017502784729004,
+        2.206796169281006,
+        1.8947690725326538,
+        2.0456435680389404,
+        1.9715702533721924,
+        1.9130148887634277,
+        1.8861674070358276,
+        1.8573720455169678
+      ],
+      "predictions": [
+        {
+          "path": "data/metal_nut/test/bent/000.png",
+          "score": 2.6127617359161377,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/001.png",
+          "score": 2.511728048324585,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/002.png",
+          "score": 2.74464750289917,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/003.png",
+          "score": 2.4049415588378906,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/004.png",
+          "score": 2.453638792037964,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/005.png",
+          "score": 2.7068989276885986,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/006.png",
+          "score": 2.5018162727355957,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/007.png",
+          "score": 2.173210382461548,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/008.png",
+          "score": 2.572484016418457,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/009.png",
+          "score": 2.5206143856048584,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/010.png",
+          "score": 2.7475838661193848,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/011.png",
+          "score": 2.890315294265747,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/012.png",
+          "score": 2.4059739112854004,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/013.png",
+          "score": 2.6711771488189697,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/014.png",
+          "score": 2.650350570678711,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/015.png",
+          "score": 2.5172524452209473,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/016.png",
+          "score": 2.6319007873535156,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/017.png",
+          "score": 2.6107394695281982,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/018.png",
+          "score": 2.659154176712036,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/019.png",
+          "score": 2.5792791843414307,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/020.png",
+          "score": 2.557771682739258,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/021.png",
+          "score": 2.4897072315216064,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/022.png",
+          "score": 2.209711790084839,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/023.png",
+          "score": 2.400836706161499,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/024.png",
+          "score": 2.4441041946411133,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/000.png",
+          "score": 2.474501371383667,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/001.png",
+          "score": 2.131019353866577,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/002.png",
+          "score": 2.616086959838867,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/003.png",
+          "score": 2.5667366981506348,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/004.png",
+          "score": 1.9744088649749756,
+          "defect": "color",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/color/005.png",
+          "score": 2.2870869636535645,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/006.png",
+          "score": 2.5181009769439697,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/007.png",
+          "score": 2.7802765369415283,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/008.png",
+          "score": 2.789968729019165,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/009.png",
+          "score": 2.8567428588867188,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/010.png",
+          "score": 2.37823486328125,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/011.png",
+          "score": 2.6995575428009033,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/012.png",
+          "score": 2.5795369148254395,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/013.png",
+          "score": 2.553114652633667,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/014.png",
+          "score": 2.848654270172119,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/015.png",
+          "score": 2.290189027786255,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/016.png",
+          "score": 2.268977403640747,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/017.png",
+          "score": 2.2883706092834473,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/018.png",
+          "score": 2.334427833557129,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/019.png",
+          "score": 2.3393969535827637,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/020.png",
+          "score": 2.7394814491271973,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/021.png",
+          "score": 2.4728446006774902,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/000.png",
+          "score": 2.828458309173584,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/001.png",
+          "score": 2.811126232147217,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/002.png",
+          "score": 2.7127199172973633,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/003.png",
+          "score": 2.999110221862793,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/004.png",
+          "score": 2.811894655227661,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/005.png",
+          "score": 2.912989377975464,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/006.png",
+          "score": 2.8606669902801514,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/007.png",
+          "score": 2.7848360538482666,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/008.png",
+          "score": 2.8060896396636963,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/009.png",
+          "score": 2.7300477027893066,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/010.png",
+          "score": 2.689490795135498,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/011.png",
+          "score": 3.0797207355499268,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/012.png",
+          "score": 2.7643346786499023,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/013.png",
+          "score": 2.8206498622894287,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/014.png",
+          "score": 2.8019979000091553,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/015.png",
+          "score": 2.8781192302703857,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/016.png",
+          "score": 2.717888593673706,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/017.png",
+          "score": 2.6608564853668213,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/018.png",
+          "score": 2.7638652324676514,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/019.png",
+          "score": 2.9146268367767334,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/020.png",
+          "score": 2.7777202129364014,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/021.png",
+          "score": 2.9003939628601074,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/022.png",
+          "score": 2.7624144554138184,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/good/000.png",
+          "score": 1.930390477180481,
+          "defect": "good",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/good/001.png",
+          "score": 1.8904310464859009,
+          "defect": "good",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/good/002.png",
+          "score": 1.9531726837158203,
+          "defect": "good",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/good/003.png",
+          "score": 1.9427238702774048,
+          "defect": "good",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/good/004.png",
+          "score": 1.8473820686340332,
+          "defect": "good",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/good/005.png",
+          "score": 1.9978384971618652,
+          "defect": "good",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/good/006.png",
+          "score": 1.900810956954956,
+          "defect": "good",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/good/007.png",
+          "score": 2.0849449634552,
+          "defect": "good",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/good/008.png",
+          "score": 2.0922164916992188,
+          "defect": "good",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/good/009.png",
+          "score": 2.1370394229888916,
+          "defect": "good",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/good/010.png",
+          "score": 1.99159574508667,
+          "defect": "good",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/good/011.png",
+          "score": 1.9262561798095703,
+          "defect": "good",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/good/012.png",
+          "score": 2.0017271041870117,
+          "defect": "good",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/good/013.png",
+          "score": 1.9659113883972168,
+          "defect": "good",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/good/014.png",
+          "score": 1.9866527318954468,
+          "defect": "good",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/good/015.png",
+          "score": 1.8539477586746216,
+          "defect": "good",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/good/016.png",
+          "score": 2.1658689975738525,
+          "defect": "good",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/good/017.png",
+          "score": 1.913460373878479,
+          "defect": "good",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/good/018.png",
+          "score": 1.9487656354904175,
+          "defect": "good",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/good/019.png",
+          "score": 1.8743956089019775,
+          "defect": "good",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/good/020.png",
+          "score": 1.8475013971328735,
+          "defect": "good",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/good/021.png",
+          "score": 1.920340657234192,
+          "defect": "good",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/scratch/000.png",
+          "score": 1.9744675159454346,
+          "defect": "scratch",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/scratch/001.png",
+          "score": 2.200777530670166,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/002.png",
+          "score": 2.38973069190979,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/003.png",
+          "score": 2.1966781616210938,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/004.png",
+          "score": 2.4308860301971436,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/005.png",
+          "score": 2.2486746311187744,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/006.png",
+          "score": 2.35299015045166,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/007.png",
+          "score": 2.659024477005005,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/008.png",
+          "score": 2.7327258586883545,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/009.png",
+          "score": 2.288270950317383,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/010.png",
+          "score": 2.408980131149292,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/011.png",
+          "score": 2.5451231002807617,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/012.png",
+          "score": 2.466034412384033,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/013.png",
+          "score": 2.5942063331604004,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/014.png",
+          "score": 2.432410717010498,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/015.png",
+          "score": 2.8195807933807373,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/016.png",
+          "score": 2.4242496490478516,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/017.png",
+          "score": 2.4470183849334717,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/018.png",
+          "score": 2.7071805000305176,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/019.png",
+          "score": 2.3795957565307617,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/020.png",
+          "score": 2.131093978881836,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/021.png",
+          "score": 2.2645821571350098,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/022.png",
+          "score": 1.9941833019256592,
+          "defect": "scratch",
+          "alarm": false
+        }
+      ]
+    },
+    {
+      "summary": {
+        "model": "padim",
+        "category": "metal_nut",
+        "threshold": 14.930595397949219,
+        "fit": 176,
+        "calibration": 44,
+        "normal": 22,
+        "defects": 93,
+        "fp": 6,
+        "fn": 9,
+        "auroc": 0.9242424242424243
+      },
+      "calibration_scores": [
+        11.07103443145752,
+        10.111530303955078,
+        13.551201820373535,
+        12.456867218017578,
+        11.280789375305176,
+        12.465736389160156,
+        14.324377059936523,
+        11.650186538696289,
+        11.695966720581055,
+        11.875210762023926,
+        12.040352821350098,
+        11.508378982543945,
+        12.417998313903809,
+        10.998172760009766,
+        13.454947471618652,
+        10.642963409423828,
+        13.019323348999023,
+        12.549426078796387,
+        10.755335807800293,
+        11.445134162902832,
+        11.206340789794922,
+        11.190906524658203,
+        9.891057968139648,
+        11.31460189819336,
+        12.189789772033691,
+        19.101903915405273,
+        13.403043746948242,
+        11.211021423339844,
+        14.195756912231445,
+        12.606840133666992,
+        11.199470520019531,
+        15.115772247314453,
+        12.435158729553223,
+        9.981057167053223,
+        14.930595397949219,
+        11.243819236755371,
+        10.741355895996094,
+        13.488856315612793,
+        13.791521072387695,
+        10.146838188171387,
+        11.722526550292969,
+        11.74091911315918,
+        9.856069564819336,
+        10.394288063049316
+      ],
+      "predictions": [
+        {
+          "path": "data/metal_nut/test/bent/000.png",
+          "score": 27.35744857788086,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/001.png",
+          "score": 17.76786231994629,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/002.png",
+          "score": 19.684131622314453,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/003.png",
+          "score": 20.06027603149414,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/004.png",
+          "score": 17.101415634155273,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/005.png",
+          "score": 18.887134552001953,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/006.png",
+          "score": 14.01923942565918,
+          "defect": "bent",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/bent/007.png",
+          "score": 19.847633361816406,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/008.png",
+          "score": 23.46245002746582,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/009.png",
+          "score": 25.365032196044922,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/010.png",
+          "score": 20.39165496826172,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/011.png",
+          "score": 39.68756103515625,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/012.png",
+          "score": 17.169639587402344,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/013.png",
+          "score": 34.535396575927734,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/014.png",
+          "score": 21.769811630249023,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/015.png",
+          "score": 16.96729278564453,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/016.png",
+          "score": 18.388050079345703,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/017.png",
+          "score": 18.311765670776367,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/018.png",
+          "score": 26.414932250976562,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/019.png",
+          "score": 22.722572326660156,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/020.png",
+          "score": 17.521636962890625,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/021.png",
+          "score": 15.212176322937012,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/022.png",
+          "score": 15.38351821899414,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/023.png",
+          "score": 20.62383460998535,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/bent/024.png",
+          "score": 21.818330764770508,
+          "defect": "bent",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/000.png",
+          "score": 18.747224807739258,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/001.png",
+          "score": 16.49888801574707,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/002.png",
+          "score": 17.553499221801758,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/003.png",
+          "score": 19.071163177490234,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/004.png",
+          "score": 14.750204086303711,
+          "defect": "color",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/color/005.png",
+          "score": 16.06291389465332,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/006.png",
+          "score": 20.629804611206055,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/007.png",
+          "score": 21.09934425354004,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/008.png",
+          "score": 25.6003475189209,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/009.png",
+          "score": 20.808860778808594,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/010.png",
+          "score": 17.5148868560791,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/011.png",
+          "score": 18.242595672607422,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/012.png",
+          "score": 24.658428192138672,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/013.png",
+          "score": 19.508285522460938,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/014.png",
+          "score": 22.191390991210938,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/015.png",
+          "score": 18.44671630859375,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/016.png",
+          "score": 19.237770080566406,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/017.png",
+          "score": 17.103403091430664,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/018.png",
+          "score": 18.531728744506836,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/019.png",
+          "score": 17.986391067504883,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/020.png",
+          "score": 19.708154678344727,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/color/021.png",
+          "score": 15.025628089904785,
+          "defect": "color",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/000.png",
+          "score": 21.43840980529785,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/001.png",
+          "score": 22.061450958251953,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/002.png",
+          "score": 22.671871185302734,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/003.png",
+          "score": 22.5252685546875,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/004.png",
+          "score": 21.051923751831055,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/005.png",
+          "score": 24.426864624023438,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/006.png",
+          "score": 21.549285888671875,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/007.png",
+          "score": 23.371585845947266,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/008.png",
+          "score": 21.03403091430664,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/009.png",
+          "score": 20.613473892211914,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/010.png",
+          "score": 20.114551544189453,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/011.png",
+          "score": 20.577510833740234,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/012.png",
+          "score": 23.045862197875977,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/013.png",
+          "score": 23.912185668945312,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/014.png",
+          "score": 26.7366943359375,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/015.png",
+          "score": 22.91176414489746,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/016.png",
+          "score": 21.562274932861328,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/017.png",
+          "score": 21.487897872924805,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/018.png",
+          "score": 22.889389038085938,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/019.png",
+          "score": 21.795204162597656,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/020.png",
+          "score": 24.184736251831055,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/021.png",
+          "score": 22.23042106628418,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/flip/022.png",
+          "score": 21.3975772857666,
+          "defect": "flip",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/good/000.png",
+          "score": 15.664555549621582,
+          "defect": "good",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/good/001.png",
+          "score": 11.322580337524414,
+          "defect": "good",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/good/002.png",
+          "score": 11.585563659667969,
+          "defect": "good",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/good/003.png",
+          "score": 17.01801872253418,
+          "defect": "good",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/good/004.png",
+          "score": 11.884856224060059,
+          "defect": "good",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/good/005.png",
+          "score": 11.98122501373291,
+          "defect": "good",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/good/006.png",
+          "score": 20.697330474853516,
+          "defect": "good",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/good/007.png",
+          "score": 12.496275901794434,
+          "defect": "good",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/good/008.png",
+          "score": 18.28931999206543,
+          "defect": "good",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/good/009.png",
+          "score": 12.385278701782227,
+          "defect": "good",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/good/010.png",
+          "score": 14.995194435119629,
+          "defect": "good",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/good/011.png",
+          "score": 13.535232543945312,
+          "defect": "good",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/good/012.png",
+          "score": 15.515681266784668,
+          "defect": "good",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/good/013.png",
+          "score": 11.676365852355957,
+          "defect": "good",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/good/014.png",
+          "score": 12.335073471069336,
+          "defect": "good",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/good/015.png",
+          "score": 11.226194381713867,
+          "defect": "good",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/good/016.png",
+          "score": 14.235474586486816,
+          "defect": "good",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/good/017.png",
+          "score": 10.884920120239258,
+          "defect": "good",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/good/018.png",
+          "score": 10.253127098083496,
+          "defect": "good",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/good/019.png",
+          "score": 10.862889289855957,
+          "defect": "good",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/good/020.png",
+          "score": 10.469416618347168,
+          "defect": "good",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/good/021.png",
+          "score": 11.433865547180176,
+          "defect": "good",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/scratch/000.png",
+          "score": 14.523812294006348,
+          "defect": "scratch",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/scratch/001.png",
+          "score": 15.075957298278809,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/002.png",
+          "score": 19.778566360473633,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/003.png",
+          "score": 14.928342819213867,
+          "defect": "scratch",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/scratch/004.png",
+          "score": 16.78778839111328,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/005.png",
+          "score": 16.522066116333008,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/006.png",
+          "score": 14.086396217346191,
+          "defect": "scratch",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/scratch/007.png",
+          "score": 19.869686126708984,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/008.png",
+          "score": 18.502037048339844,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/009.png",
+          "score": 16.865320205688477,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/010.png",
+          "score": 16.469200134277344,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/011.png",
+          "score": 18.235877990722656,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/012.png",
+          "score": 17.59183692932129,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/013.png",
+          "score": 18.899917602539062,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/014.png",
+          "score": 14.304821968078613,
+          "defect": "scratch",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/scratch/015.png",
+          "score": 24.325611114501953,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/016.png",
+          "score": 18.251935958862305,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/017.png",
+          "score": 15.238390922546387,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/018.png",
+          "score": 23.416196823120117,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/019.png",
+          "score": 15.10948371887207,
+          "defect": "scratch",
+          "alarm": true
+        },
+        {
+          "path": "data/metal_nut/test/scratch/020.png",
+          "score": 14.425383567810059,
+          "defect": "scratch",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/scratch/021.png",
+          "score": 13.699599266052246,
+          "defect": "scratch",
+          "alarm": false
+        },
+        {
+          "path": "data/metal_nut/test/scratch/022.png",
+          "score": 14.711465835571289,
+          "defect": "scratch",
+          "alarm": false
+        }
+      ]
+    }
+  ]
+}

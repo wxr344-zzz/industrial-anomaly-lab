@@ -1,0 +1,32 @@
+{
+  "configurations": [
+    {
+      "model": "patchcore",
+      "size": 224,
+      "images": 83,
+      "ui_score": "2.180"
+    },
+    {
+      "model": "patchcore",
+      "size": 320,
+      "images": 83,
+      "ui_score": "2.548"
+    },
+    {
+      "model": "padim",
+      "size": 224,
+      "images": 83,
+      "ui_score": "23.030"
+    },
+    {
+      "model": "padim",
+      "size": 320,
+      "images": 83,
+      "ui_score": "25.975"
+    }
+  ],
+  "validated_rows": 332,
+  "ui_sample": "data/bottle/test/contamination/001.png",
+  "normal_sample_has_no_mask": true,
+  "image_dimension_guard": true
+}

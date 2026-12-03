@@ -1,0 +1,11 @@
+[browser]
+gatherUsageStats = false
+[server]
+headless = true
+fileWatcherType = "none"
+address = "127.0.0.1"
+port = 8501
+maxUploadSize = 10
+[theme]
+primaryColor = "#18b89b"
+base = "dark"

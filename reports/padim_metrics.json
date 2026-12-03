@@ -1,0 +1,55 @@
+{
+  "model": "padim",
+  "backbone": "resnet18",
+  "input_size": 224,
+  "seed": 42,
+  "fit_count": 167,
+  "calibration_count": 42,
+  "threshold": 16.975114822387695,
+  "heat_scale": 16.975114822387695,
+  "threshold_policy": "95th percentile (higher) of 42 held-out normal train scores; not a guaranteed deployment FPR",
+  "fit_seconds": 3.532045800006017,
+  "device": "cuda",
+  "torch_version": "2.6.0+cu124",
+  "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "fit_peak_gpu_mb": 870.561792,
+  "coreset_ratio": null,
+  "anomalib": "2.2.0",
+  "pretrained": "ImageNet resnet18-f37072fd from download.pytorch.org",
+  "split_sha256": "89c07ec96bb3625f74ae3ad9f1abda7a1724d9bec63c2908c446adcf2c2d064a",
+  "test_count": 83,
+  "image_auroc": 0.9952380952380953,
+  "image_ap": 0.9985458985458984,
+  "pixel_auroc_224": 0.9837500252693128,
+  "precision": 0.9838709677419355,
+  "recall": 0.9682539682539683,
+  "f1": 0.976,
+  "tn": 19,
+  "fp": 1,
+  "fn": 2,
+  "tp": 61,
+  "false_positive_rate": 0.05,
+  "median_forward_ms": 18.56759999645874,
+  "p95_forward_ms": 19.531150003604125,
+  "inference_peak_gpu_mb": 160.017408,
+  "checkpoint_mb": 137.875384,
+  "per_defect": {
+    "broken_large": {
+      "n": 20,
+      "predicted_anomalous": 20
+    },
+    "broken_small": {
+      "n": 22,
+      "predicted_anomalous": 22
+    },
+    "contamination": {
+      "n": 21,
+      "predicted_anomalous": 19
+    },
+    "good": {
+      "n": 20,
+      "predicted_anomalous": 1
+    }
+  },
+  "limitations": "Single bottle category. Pixel AUROC at resized 224x224. No AUPRO. Forward timing excludes preprocessing, file I/O and rendering. Baseline comparison, not a new algorithm or official leaderboard reproduction."
+}

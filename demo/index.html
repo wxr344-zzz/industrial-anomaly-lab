@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Industrial Anomaly Lab · Bottle inspection</title>
+<link rel="stylesheet" href="lab.css">
+<script defer src="data.js"></script>
+<script defer src="lab.js"></script>
+</head>
+<body>
+<header><div class="wrap top"><strong><i></i>Industrial Anomaly Lab</strong><button id="language">中文</button></div></header>
+<main class="wrap">
+  <h1 id="title"></h1><p id="intro"></p>
+  <section class="toolbar">
+    <label><span id="modelLabel"></span><select id="model"><option value="patchcore">PatchCore</option><option value="padim">PaDiM</option></select></label>
+    <label><span id="caseLabel"></span><select id="sample"></select></label>
+    <label class="range"><span><span id="thresholdLabel"></span> <output id="value"></output></span><input type="range" id="threshold" min="50" max="200" step="1" value="100"></label>
+    <button id="reset"></button>
+  </section>
+  <div class="sub"><div id="motion"></div><label><input id="heat" type="checkbox" checked><span id="heatLabel"></span></label></div>
+  <div id="panels"></div>
+  <div class="feedback"><strong id="outcome"></strong><span id="all"></span></div>
+  <details><summary id="method"></summary><p id="explain"></p></details>
+  <footer>MVTec AD · MVTec Software GmbH · <a href="https://www.mvtec.com/research-teaching/datasets/mvtec-ad">Dataset</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> · <span id="credit"></span></footer>
+</main>
+</body></html>

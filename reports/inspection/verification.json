@@ -1,0 +1,10 @@
+{
+  "rows": 664,
+  "clean_scores_match": true,
+  "toy_aupro_and_regions": true,
+  "ui_replay": [
+    "data/bottle/test/good/000.png",
+    "data/bottle/test/contamination/015.png"
+  ],
+  "unvalidated_size_disabled": true
+}

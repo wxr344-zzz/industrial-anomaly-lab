@@ -1,0 +1,26 @@
+{
+  "split_integrity": true,
+  "checkpoint_roundtrip": {
+    "patchcore": true,
+    "padim": true
+  },
+  "ui_patchcore": {
+    "metrics": [
+      "疑似异常",
+      "3.120",
+      "1.467",
+      "34.4 ms"
+    ],
+    "errors": 0
+  },
+  "ui_padim": {
+    "metrics": [
+      "疑似异常",
+      "27.439",
+      "16.975",
+      "33.2 ms"
+    ],
+    "errors": 0
+  },
+  "threshold_control": true
+}
