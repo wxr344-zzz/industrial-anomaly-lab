@@ -1,0 +1,15 @@
+name: Check published results
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m compileall -q app.py src scripts
+      - run: python scripts/check_release.py
+      - run: node --check demo/lab.js
