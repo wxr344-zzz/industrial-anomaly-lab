@@ -1,5 +1,7 @@
 # 工业异常检测实验室
 
+[![Check published results](https://github.com/wxr344-zzz/industrial-anomaly-lab/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/wxr344-zzz/industrial-anomaly-lab/actions/workflows/checks.yml)
+
 [English](README.md) · [下载单文件演示](https://github.com/wxr344-zzz/industrial-anomaly-lab/releases/latest/download/IndustrialAnomalyLab.html) · [两类产品的评测记录](reports/benchmarks)
 
 下载上方独立 HTML 文件后直接用浏览器打开。也可以下载仓库压缩包并解压，双击 `demo/index.html` 即可试用。切换模型、调整阈值，观察整批瓶口样本的误报与漏检如何变化。页面使用已保存的预测和热力图，支持离线中英文切换。用 Python 3.11 运行 `python scripts/package_release.py` 可生成独立分享文件 `IndustrialAnomalyLab.html`。

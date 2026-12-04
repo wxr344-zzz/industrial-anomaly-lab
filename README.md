@@ -1,5 +1,7 @@
 # Industrial Anomaly Lab
 
+[![Check published results](https://github.com/wxr344-zzz/industrial-anomaly-lab/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/wxr344-zzz/industrial-anomaly-lab/actions/workflows/checks.yml)
+
 [简体中文](README.zh-CN.md) · [Download offline demo](https://github.com/wxr344-zzz/industrial-anomaly-lab/releases/latest/download/IndustrialAnomalyLab.html) · [Model benchmarks](reports/benchmarks) · [Motion study](reports/inspection/motion_summary.json)
 
 **Can a small shift turn a good bottle into a reject?** Replay the same bottle before and after simulated movement, switch between PatchCore and PaDiM, and adjust the alarm threshold. The counters recalculate false alarms and misses across all 83 samples.
